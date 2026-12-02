@@ -7,7 +7,7 @@
 - 🌱 Currently deepening knowledge in  ***`Google Cloud Platform, advanced Statistics for applied data science`***.
 - 🧠 I'm driven by ***`solving complex problems`*** through ***`creative thinking, automation, and scalable data pipelines`***.
 - 💬 Talk to me about videogames, movies, anime,  ***`Economics Maths, Statistics & Programming Data`***.
-- ⚡ Fun fact: My favorite color is ***`Red`***, even the best superhero is ***`Dead Pool`*** and my favorite soccer team is ***`Liverpool FC`*** ❤️⚽.
+- ⚡ Fun fact: My favorite color is ***`Red`***, so of course the best superhero is ***`Dead Pool`***, and my favorite soccer team is ***`Where Lucho Play`*** ❤️⚽.
   
 <!--
 **TeusM224/TeusM224** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
